@@ -1,0 +1,1 @@
+You can find the n1ghtfall .zshrc code here
