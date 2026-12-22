@@ -1,1 +1,0 @@
-[You can find the n1ghtfall .zshrc code here](https://github.com/reorientate/n1ghtfall/wiki/n1ghtfall-2.6-.zshrc-code)
